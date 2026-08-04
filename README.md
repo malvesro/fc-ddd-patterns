@@ -19,13 +19,20 @@ npm install
 npm test
 ```
 
-O comando executa primeiro a verificação de tipos TypeScript (`tsc --noEmit`) e em seguida roda todos os testes com Jest.
+O comando executa a suíte completa de testes usando o Jest.
 
 Para rodar apenas os testes do `OrderRepository`:
 
 ```bash
 npx jest order.repository.spec.ts
 ```
+
+Para rodar apenas os testes dos eventos de `Customer`:
+
+```bash
+npx jest customer-events.spec.ts
+```
+
 
 ## Conceitos aplicados
 
