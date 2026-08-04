@@ -5,9 +5,11 @@
 
 export default {
   transform: {
-    "^.+\.(t|j)sx?$": ["@swc/jest"],
-    
+    "^.+\\.(t|j)sx?$": ["@swc/jest"],
   },
+  transformIgnorePatterns: [
+    "node_modules/(?!(uuid)/)",
+  ],
   // All imported modules in your tests should be mocked automatically
   // automock: false,
 
